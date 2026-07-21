@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"print\\('ok'\\)\")",
+      "PowerShell(try { \\(Invoke-WebRequest -Uri \"http://localhost:8090/index.html\" -UseBasicParsing -TimeoutSec 5\\).StatusCode } catch { \"FAILED: $\\($_.Exception.Message\\)\" })",
+      "Bash(command -v python)",
+      "Bash(command -v py)",
+      "Bash(command -v npx)"
+    ]
+  }
+}

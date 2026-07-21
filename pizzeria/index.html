@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria Vesuvio &ndash; Napolitansk pizza i Huddinge</title>
+<meta name="description" content="Pizzeria Vesuvio p&aring; Sn&auml;ckv&auml;gen 36 i Huddinge &ndash; &auml;kta napolitansk pizza fr&aring;n vedugn, 24 timmars j&auml;st deg och kall &ouml;l till. Pizzor 149&ndash;219 kr.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#127829;</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  Vedugnen &auml;r varm &ndash; &ouml;ppet till 22:00 ikv&auml;ll &nbsp;&bull;&nbsp; Sn&auml;ckv&auml;gen 36, Huddinge &nbsp;&bull;&nbsp; <a href="tel:+46812345678">08-123 456 78</a>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark">V</span>
+      <span class="logo-text">Pizzeria <em>Vesuvio</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Hem</a>
+      <a href="#about">Om oss</a>
+      <a href="#menu">Meny</a>
+      <a href="#craft">Hantverket</a>
+      <a href="#hours">&Ouml;ppettider</a>
+      <a href="#contact">Hitta hit</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary nav-cta">Boka bord</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="&Ouml;ppna meny" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <p class="eyebrow reveal">Vera Pizza Napoletana</p>
+      <h1 class="reveal">Napolitansk pizza <span>fr&aring;n vedugn</span></h1>
+      <p class="hero-tagline reveal">90 sekunder i 450 grader. Luftig kant, San Marzano-tomat och en kall &ouml;l till &ndash; mitt i Huddinge.</p>
+      <div class="hero-actions reveal">
+        <a href="#menu" class="btn btn-primary">Se menyn</a>
+        <a href="#contact" class="btn btn-outline">Boka bord</a>
+      </div>
+      <p class="hero-meta reveal">Sn&auml;ckv&auml;gen 36, Huddinge &nbsp;&bull;&nbsp; Pizzor 149&ndash;219 kr</p>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scrolla ner">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <div class="about-photo photo-1"></div>
+        <div class="about-photo photo-2"></div>
+        <div class="about-badge">
+          <strong>450&deg;</strong>
+          <span>vedeldad ugn</span>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">Om Vesuvio</p>
+        <h2>Ett stycke Neapel i Huddinge</h2>
+        <p>Vi g&ouml;r pizza p&aring; det gamla napolitanska viset: en deg med bara mj&ouml;l, vatten, salt och j&auml;st som f&aring;r vila i minst 24 timmar, formad f&ouml;r hand &ndash; aldrig med kavel. Tomaterna kommer fr&aring;n Kampanien, mozzarellan &auml;r f&auml;rsk fiordilatte och olivoljan extra vergine.</p>
+        <p>Resultatet &auml;r en pizza med mjuk, luftig kant, l&auml;tt br&auml;nda bubblor och en mitt som du viker ihop och &auml;ter med h&auml;nderna. Precis som de g&ouml;r den nere i Neapel.</p>
+        <ul class="about-points">
+          <li><span>&#128293;</span> Vedeldad kupolugn p&aring; 450 grader</li>
+          <li><span>&#127813;</span> San Marzano-tomater fr&aring;n Kampanien</li>
+          <li><span>&#129472;</span> F&auml;rsk mozzarella varje morgon</li>
+          <li><span>&#127866;</span> Noga utvalda &ouml;l till varje pizza</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <p class="eyebrow center reveal">Menyn</p>
+      <h2 class="section-title center reveal">Pizze &amp; annat gott</h2>
+      <p class="section-sub center reveal">Alla pizzor bakas i vedugn och serveras hela &ndash; vi delar dem inte. Pizzorna kostar mellan 149 och 219 kr.</p>
+
+      <div class="menu-tabs reveal" role="tablist">
+        <button class="tab-btn active" data-tab="pizza">Pizze</button>
+        <button class="tab-btn" data-tab="antipasti">Antipasti</button>
+        <button class="tab-btn" data-tab="dolci">Dolci</button>
+        <button class="tab-btn" data-tab="beer">&Ouml;l &amp; dryck</button>
+      </div>
+
+      <div class="menu-panels">
+        <div class="menu-panel active" data-panel="pizza">
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Marinara <span class="tag tag-veg">Vegan</span></h3><span class="dots"></span><span class="price">149 kr</span></div>
+            <p>San Marzano-tomat, vitl&ouml;k, oregano, extra vergine olivolja. Napolitansk urklassiker &ndash; helt utan ost.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Margherita</h3><span class="dots"></span><span class="price">165 kr</span></div>
+            <p>Tomat, fiordilatte-mozzarella, f&auml;rsk basilika, olivolja.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Ortolana <span class="tag tag-veg">Veg</span></h3><span class="dots"></span><span class="price">175 kr</span></div>
+            <p>Tomat, mozzarella, grillad zucchini, aubergine och paprika.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Diavola <span class="tag tag-hot">Stark</span></h3><span class="dots"></span><span class="price">185 kr</span></div>
+            <p>Tomat, mozzarella, kryddig salame piccante, chiliolja.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Prosciutto e Funghi</h3><span class="dots"></span><span class="price">189 kr</span></div>
+            <p>Tomat, mozzarella, kokt skinka och f&auml;rska champinjoner.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Bufala DOP</h3><span class="dots"></span><span class="price">195 kr</span></div>
+            <p>Tomat, buffelmozzarella DOP, basilika, olivolja.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Quattro Formaggi</h3><span class="dots"></span><span class="price">199 kr</span></div>
+            <p>Mozzarella, gorgonzola, pecorino och parmigiano reggiano.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Capricciosa</h3><span class="dots"></span><span class="price">205 kr</span></div>
+            <p>Tomat, mozzarella, skinka, kron&auml;rtskocka, champinjon och oliver.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Tartufo</h3><span class="dots"></span><span class="price">215 kr</span></div>
+            <p>Mozzarella, tryffelkr&auml;m, champinjon, parmigiano och ruccola.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Vesuvio Speciale <span class="tag tag-hot">Stark</span></h3><span class="dots"></span><span class="price">219 kr</span></div>
+            <p>Husets stolthet: 'nduja fr&aring;n Kalabrien, buffelmozzarella, k&ouml;rsb&auml;rstomater och basilika.</p>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-panel="antipasti">
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Bruschetta al pomodoro</h3><span class="dots"></span><span class="price">89 kr</span></div>
+            <p>Rostat surdegsbr&ouml;d, k&ouml;rsb&auml;rstomat, vitl&ouml;k och basilika.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Antipasto misto</h3><span class="dots"></span><span class="price">145 kr</span></div>
+            <p>Lufttorkad skinka, salami, oliver, inlagda gr&ouml;nsaker och pecorino.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Insalata Caprese</h3><span class="dots"></span><span class="price">125 kr</span></div>
+            <p>Buffelmozzarella, tomat, basilika och olivolja.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Frittatine</h3><span class="dots"></span><span class="price">95 kr</span></div>
+            <p>Friterade pastabollar med b&eacute;chamel &ndash; gatumat fr&aring;n Neapel.</p>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-panel="dolci">
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Tiramis&ugrave;</h3><span class="dots"></span><span class="price">95 kr</span></div>
+            <p>Gjord p&aring; huset med mascarpone och espresso.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Sfogliatella</h3><span class="dots"></span><span class="price">85 kr</span></div>
+            <p>Neapels klassiska knapriga bakverk med ricottafyllning.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Pizza Nutella</h3><span class="dots"></span><span class="price">99 kr</span></div>
+            <p>V&aring;r deg fr&aring;n vedugnen med Nutella och florsocker. Delas g&auml;rna.</p>
+          </div>
+        </div>
+
+        <div class="menu-panel" data-panel="beer">
+          <p class="panel-intro">&Ouml;l och napolitansk pizza h&ouml;r ihop. Vi har alltid italiensk lager p&aring; flaska och ett roterande urval p&aring; fat.</p>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Peroni Nastro Azzurro</h3><span class="dots"></span><span class="price">75 kr</span></div>
+            <p>Torr italiensk lager, 33 cl. Klassikern till Margherita.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Birra Moretti</h3><span class="dots"></span><span class="price">75 kr</span></div>
+            <p>Mjuk och maltig lager, 33 cl.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Moretti La Rossa</h3><span class="dots"></span><span class="price">89 kr</span></div>
+            <p>Dubbelmalt med kolabeska, 33 cl. Passar Diavola och Tartufo.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Fat&ouml;l &ndash; dagens</h3><span class="dots"></span><span class="price">fr&aring;n 69 kr</span></div>
+            <p>Roterande urval, ofta fr&aring;n lokala bryggerier. Fr&aring;ga i baren.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Vin p&aring; glas</h3><span class="dots"></span><span class="price">fr&aring;n 95 kr</span></div>
+            <p>Italienskt r&ouml;tt, vitt och bubbel &ndash; vi guidar g&auml;rna.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-head"><h3>Alkoholfritt</h3><span class="dots"></span><span class="price">fr&aring;n 45 kr</span></div>
+            <p>Alkoholfri &ouml;l, San Pellegrino, Chinotto och espresso.</p>
+          </div>
+        </div>
+      </div>
+      <p class="menu-note reveal">Glutenfri deg finns &ndash; s&auml;g till vid best&auml;llning. Har du allergier? Fr&aring;ga oss, vi l&ouml;ser det. &#127807;</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section class="craft" id="craft">
+    <div class="container">
+      <p class="eyebrow center reveal">Hantverket</p>
+      <h2 class="section-title center reveal">Fr&aring;n deg till bord</h2>
+      <div class="craft-grid reveal">
+        <div class="craft-step">
+          <span class="step-num">01</span>
+          <h3>Degen</h3>
+          <p>Mj&ouml;l av typ 00, vatten, havssalt och en nypa j&auml;st. Inget mer.</p>
+        </div>
+        <div class="craft-step">
+          <span class="step-num">02</span>
+          <h3>Vilan</h3>
+          <p>Minst 24 timmars l&aring;ngsam j&auml;sning ger smak och l&auml;tthet.</p>
+        </div>
+        <div class="craft-step">
+          <span class="step-num">03</span>
+          <h3>Handen</h3>
+          <p>Degen formas alltid f&ouml;r hand s&aring; att all luft stannar i kanten.</p>
+        </div>
+        <div class="craft-step">
+          <span class="step-num">04</span>
+          <h3>Elden</h3>
+          <p>90 sekunder i 450 grader &ndash; d&aring; &auml;r pizzan klar att b&auml;ras ut.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS + CTA -->
+  <section class="hours" id="hours">
+    <div class="container hours-grid">
+      <div class="hours-card reveal">
+        <p class="eyebrow">&Ouml;ppettider</p>
+        <h2>N&auml;r ugnen &auml;r varm</h2>
+        <table class="hours-table">
+          <tr><td>M&aring;ndag</td><td>St&auml;ngt</td></tr>
+          <tr><td>Tisdag &ndash; Torsdag</td><td>16:00 &ndash; 22:00</td></tr>
+          <tr><td>Fredag</td><td>15:00 &ndash; 23:00</td></tr>
+          <tr><td>L&ouml;rdag</td><td>13:00 &ndash; 23:00</td></tr>
+          <tr><td>S&ouml;ndag</td><td>13:00 &ndash; 21:00</td></tr>
+        </table>
+        <p class="hours-note">Sista best&auml;llning 30 minuter innan st&auml;ngning.</p>
+      </div>
+      <div class="cta-card reveal">
+        <h2>Boka bord hos oss</h2>
+        <p>Vi tar emot b&aring;de sm&aring; och stora s&auml;llskap. Ring oss eller skicka en f&ouml;rfr&aring;gan s&aring; ordnar vi plats vid ugnen.</p>
+        <div class="cta-actions">
+          <a href="tel:+46812345678" class="btn btn-primary">Ring 08-123 456 78</a>
+          <a href="#contact" class="btn btn-outline">Skicka f&ouml;rfr&aring;gan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="eyebrow center reveal">St&auml;mningen</p>
+      <h2 class="section-title center reveal">Ugnen, borden och g&auml;sterna</h2>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item g1"></div>
+        <div class="gallery-item g2"></div>
+        <div class="gallery-item g3"></div>
+        <div class="gallery-item g4"></div>
+        <div class="gallery-item g5"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Hitta hit</p>
+        <h2>Sn&auml;ckv&auml;gen 36, Huddinge</h2>
+        <ul class="contact-list">
+          <li>
+            <span class="ci-icon">&#128205;</span>
+            <div><strong>Adress</strong><br>Sn&auml;ckv&auml;gen 36, Huddinge</div>
+          </li>
+          <li>
+            <span class="ci-icon">&#128222;</span>
+            <div><strong>Telefon</strong><br><a href="tel:+46812345678">08-123 456 78</a></div>
+          </li>
+          <li>
+            <span class="ci-icon">&#9993;&#65039;</span>
+            <div><strong>E-post</strong><br><a href="mailto:ciao@pizzeriavesuvio.se">ciao@pizzeriavesuvio.se</a></div>
+          </li>
+          <li>
+            <span class="ci-icon">&#128338;</span>
+            <div><strong>&Ouml;ppettider</strong><br>Se fullst&auml;ndiga tider ovan</div>
+          </li>
+        </ul>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+
+      <div class="contact-map reveal">
+        <iframe
+          title="Karta till Pizzeria Vesuvio, Sn&auml;ckv&auml;gen 36 i Huddinge"
+          src="https://www.google.com/maps?q=Sn%C3%A4ckv%C3%A4gen%2036%2C%20Huddinge&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <h3>Bordsf&ouml;rfr&aring;gan</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Namn</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-post</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">&Ouml;nskat datum</label>
+            <input type="date" id="date" name="date">
+          </div>
+          <div class="form-group">
+            <label for="guests">Antal g&auml;ster</label>
+            <input type="number" id="guests" name="guests" min="1" max="50" placeholder="t.ex. 4">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Meddelande</label>
+          <textarea id="message" name="message" rows="4" placeholder="Allergier, barnstol, &ouml;nskem&aring;l om bord..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Skicka f&ouml;rfr&aring;gan</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark">V</span>
+      <span class="logo-text">Pizzeria <em>Vesuvio</em></span>
+    </div>
+    <p>Sn&auml;ckv&auml;gen 36, Huddinge &nbsp;&bull;&nbsp; 08-123 456 78 &nbsp;&bull;&nbsp; ciao@pizzeriavesuvio.se</p>
+    <p class="footer-copy">&copy; <span id="year"></span> Pizzeria Vesuvio. Alla r&auml;ttigheter f&ouml;rbeh&aring;llna.</p>
+  </div>
+</footer>
+
+<a href="#home" class="back-to-top" id="backToTop" aria-label="Till toppen">&uarr;</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
