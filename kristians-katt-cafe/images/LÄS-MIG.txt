@@ -1,0 +1,22 @@
+BILDER – Kristians Katt Cafe
+============================
+
+Lägg dina bilder i den här mappen med exakt dessa filnamn, så dyker de
+upp på sidan automatiskt. Vill du använda andra namn: ändra src="..."
+i index.html.
+
+Filnamn              Var den syns              Format (ungefär)
+---------------------------------------------------------------------
+hero-cafe.jpg        Toppen av sidan           stående, 5:6  (t.ex. 1000×1200)
+om-oss.jpg           Sektionen "Om oss"        stående, 4:5  (t.ex. 1000×1250)
+katt-sixten.jpg      Katterna                  kvadratisk    (t.ex. 800×800)
+katt-bulle.jpg       Katterna                  kvadratisk    (t.ex. 800×800)
+katt-vera.jpg        Katterna                  kvadratisk    (t.ex. 800×800)
+katt-nisse.jpg       Katterna                  kvadratisk    (t.ex. 800×800)
+interior.jpg         Sektionen "Besök oss"     liggande, 16:10 (t.ex. 1400×875)
+
+Tips:
+- Bilderna beskärs automatiskt (object-fit: cover) – motivet bör ligga mitt i.
+- Håll filerna under ~300 kB så laddar sidan snabbt. .jpg eller .webp funkar.
+- Alt-texterna står i index.html – ändra dem så de beskriver DINA bilder.
+- Innan bilderna finns visas en lugn beige platshållarruta.
