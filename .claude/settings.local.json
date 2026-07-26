@@ -5,7 +5,10 @@
       "PowerShell(try { \\(Invoke-WebRequest -Uri \"http://localhost:8090/index.html\" -UseBasicParsing -TimeoutSec 5\\).StatusCode } catch { \"FAILED: $\\($_.Exception.Message\\)\" })",
       "Bash(command -v python)",
       "Bash(command -v py)",
-      "Bash(command -v npx)"
+      "Bash(command -v npx)",
+      "PowerShell(\\(Get-Command python -ErrorAction SilentlyContinue\\).Source; \\(Get-Command npx -ErrorAction SilentlyContinue\\).Source)",
+      "PowerShell(\\(Get-Command node -ErrorAction SilentlyContinue\\).Source; \\(Get-Command npm -ErrorAction SilentlyContinue\\).Source)",
+      "PowerShell(Invoke-Item \"D:\\\\Claude Code\\\\Hemsidor\\\\Frisörslaong Hemsida Test\\\\index.html\")"
     ]
   }
 }
